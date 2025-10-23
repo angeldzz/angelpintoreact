@@ -2,11 +2,11 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import reportWebVitals from './reportWebVitals';
-import JugadoresEquipos from './components/JugadoresEquipos';
+import Buscador from './components/Buscador';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-    <JugadoresEquipos/>
+    <Buscador/>
 );
 
 // If you want to start measuring performance in your app, pass a function
